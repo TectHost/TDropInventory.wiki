@@ -1,0 +1,1 @@
+The `worlds` section are the worlds that are enabled, all the worlds that are not there are not enabled, you can add as many as you want.
